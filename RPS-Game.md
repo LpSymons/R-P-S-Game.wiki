@@ -33,6 +33,7 @@ The application should:
       
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Game Use Case Diagram (20 Marks)
+<img src="" height="410" />  
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
