@@ -40,11 +40,15 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-<img src="" height="410" /> 
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/usecase.png" height="410" />
 
 ## Game Testing
 ### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/Start.png" height="410" />
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/2ns.png" height="410" />
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/3rd.png" height="410" />
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/4th.png" height="410" />
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/5th.png" height="410" />
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
