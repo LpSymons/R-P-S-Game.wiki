@@ -30,15 +30,18 @@ The application should:
 ## Advanced Features
 1. High Score Table
 2. Two Human Player Version 
-      
+     
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
+
+
 ## Game Use Case Diagram (20 Marks)
-<img src="" height="410" />  
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+<img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/class.png" height="410" />  
+
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+<img src="" height="410" /> 
+
 ## Game Testing
 ### Screen Shots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
