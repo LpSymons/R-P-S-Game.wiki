@@ -49,13 +49,14 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 <img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/3rd.png" height="410" />
 <img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/4th.png" height="410" />
 <img src="https://github.com/LpSymons/R-P-S-Game/blob/main/Screenshots/5th.png" height="410" />
+
 ### Game Walkthrough (20 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+
+
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. The game does not support currently support two players.
+2. When the game draws it does not count that as a round complete thus the round counter stays the same. 
+3. Would look much better if there was some more detail for the user to look at as the form is very basic to view.
+4. To include a menu screen at the start to offer the user some more inputs for the game and make the game feel more complete 
+5. Another feature that would be better to add would be a high score table that could be viewed at the end of each game.
